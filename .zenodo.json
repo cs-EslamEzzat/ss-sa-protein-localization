@@ -1,0 +1,36 @@
+{
+  "title": "Code for \"Combining scatter search with simulated annealing for optimizing protein localization prediction\"",
+  "upload_type": "software",
+  "license": "mit",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Attia, Eslam E. M.",
+      "orcid": "0009-0002-4288-3369",
+      "affiliation": "Department of Computer Science, Minia University, Egypt"
+    },
+    {
+      "name": "Ibrahim, Osman Ali Sadek",
+      "affiliation": "Department of Computer Science, Minia University, Egypt"
+    },
+    {
+      "name": "Ali, Abdelmgeid A.",
+      "affiliation": "Department of Computer Science, Minia University, Egypt"
+    }
+  ],
+  "description": "<p>Python code for the hybrid scatter search and simulated annealing (SS+SA) classifier for protein localization on the UCI E. coli and Yeast datasets, with the original notebook, a seeded command-line version and results over repeated runs.</p>",
+  "keywords": [
+    "scatter search",
+    "simulated annealing",
+    "metaheuristics",
+    "protein localization",
+    "bioinformatics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1007/s13721-026-00770-y",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article"
+    }
+  ]
+}
