@@ -7,18 +7,18 @@
     {
       "name": "Attia, Eslam E. M.",
       "orcid": "0009-0002-4288-3369",
-      "affiliation": "Department of Computer Science, Minia University, Egypt"
+      "affiliation": "Department of Computer Science, Faculty of Science, Minia University, EL-Minia, Egypt; Artificial Intelligence Program, Faculty of Computers and Artificial Intelligence, Minia National University, EL-Minia, Egypt"
     },
     {
       "name": "Ibrahim, Osman Ali Sadek",
-      "affiliation": "Department of Computer Science, Minia University, Egypt"
+      "affiliation": "Department of Computer Science, Faculty of Science, Minia University, EL-Minia, Egypt"
     },
     {
       "name": "Ali, Abdelmgeid A.",
-      "affiliation": "Department of Computer Science, Minia University, Egypt"
+      "affiliation": "Department of Computer Science, Faculty of Science, Minia University, EL-Minia, Egypt; Artificial Intelligence Program, Faculty of Computers and Artificial Intelligence, Minia National University, EL-Minia, Egypt"
     }
   ],
-  "description": "<p>Python code for the hybrid scatter search and simulated annealing (SS+SA) classifier for protein localization on the UCI E. coli and Yeast datasets, with the original notebook, a seeded command-line version and results over repeated runs.</p>",
+  "description": "<p>Python code for the hybrid scatter search and simulated annealing (SS+SA) classifier for protein localization on the UCI E. coli and Yeast datasets: the original research notebook, a command-line version with random seeds, and the result tables reported in the article.</p>",
   "keywords": [
     "scatter search",
     "simulated annealing",

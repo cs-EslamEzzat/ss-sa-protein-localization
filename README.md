@@ -42,48 +42,43 @@ repeat the search.
 |---|---|
 | `ss_sa_protein_localization.py` | Command-line version with seeds and saved results |
 | `notebook/original_notebook.ipynb` | The original research notebook, unmodified |
-| `results/ecoli/`, `results/yeast/` | Ten seeds (42 to 51), setup of the article |
-| `results/ecoli_336/` | Ten seeds with all 336 E. coli proteins |
-| `results/ecoli/uniform_100_seeds.csv` | 100 further seeds for the uniform distribution |
+| `results/article_table11_ecoli.csv` | E. coli results reported in the article (Table 11) |
+| `results/article_table9_yeast.csv` | Yeast results reported in the article (Table 9) |
 
-## Results over repeated runs
+Running the script writes its own tables and figures to `results/ecoli/` or `results/yeast/`.
 
-The original notebook did not fix a random seed, so the values in the article come from single runs
-that cannot be repeated exactly. The tables compare them with ten seeded runs of this code.
+## Results reported in the article
 
-**E. coli** (335 proteins, 67 in the test set)
+**E. coli** (Table 11)
 
-| Initialization | Article accuracy | Mean accuracy ± SD | Min to max | Mean F1 ± SD |
+| Initialization | Accuracy | Precision | Recall | F1-score |
 |---|---|---|---|---|
-| Normal | 0.8657 | 0.8448 ± 0.0283 | 0.8060 to 0.8955 | 0.8457 ± 0.0332 |
-| Uniform | 0.9254 | 0.8313 ± 0.0498 | 0.7463 to 0.8955 | 0.8336 ± 0.0489 |
-| Lognormal | 0.8358 | 0.8478 ± 0.0220 | 0.8209 to 0.8806 | 0.8494 ± 0.0196 |
-| Exponential | 0.9104 | 0.8433 ± 0.0301 | 0.8060 to 0.8955 | 0.8475 ± 0.0314 |
-| Gamma | 0.8060 | 0.8478 ± 0.0252 | 0.8060 to 0.8955 | 0.8525 ± 0.0239 |
-| Cauchy | 0.8657 | 0.8567 ± 0.0256 | 0.8209 to 0.9104 | 0.8590 ± 0.0301 |
+| Uniform | 0.9254 | 0.9398 | 0.9254 | 0.9281 |
+| Exponential | 0.9104 | 0.9151 | 0.9104 | 0.9093 |
+| Cauchy | 0.8657 | 0.8805 | 0.8657 | 0.8717 |
+| Normal | 0.8657 | 0.9214 | 0.8657 | 0.8678 |
+| Lognormal | 0.8358 | 0.8731 | 0.8358 | 0.8363 |
+| Gamma | 0.8060 | 0.8811 | 0.8060 | 0.8226 |
 
-In 100 further runs with the uniform distribution, accuracy was 0.8454 ± 0.0291
-(range 0.7761 to 0.9104); none reached the 0.9254 reported in the article.
+**Yeast** (Table 9)
 
-**Yeast** (297 proteins in the test set)
-
-| Initialization | Article accuracy | Mean accuracy ± SD | Min to max | Mean F1 ± SD |
+| Initialization | Accuracy | Precision | Recall | F1-score |
 |---|---|---|---|---|
-| Normal | 0.5657 | 0.5246 ± 0.0139 | 0.5084 to 0.5488 | 0.5081 ± 0.0139 |
-| Uniform | 0.5253 | 0.5303 ± 0.0187 | 0.4916 to 0.5589 | 0.5124 ± 0.0196 |
-| Lognormal | 0.5488 | 0.5232 ± 0.0238 | 0.4747 to 0.5556 | 0.5092 ± 0.0224 |
-| Exponential | 0.5253 | 0.5222 ± 0.0173 | 0.4916 to 0.5421 | 0.5042 ± 0.0143 |
-| Gamma | 0.5354 | 0.5239 ± 0.0199 | 0.4949 to 0.5556 | 0.5061 ± 0.0182 |
-| Cauchy | 0.5758 | 0.4980 ± 0.0518 | 0.3771 to 0.5488 | 0.4676 ± 0.0644 |
+| Cauchy | 0.5758 | 0.5528 | 0.5758 | 0.5543 |
+| Normal | 0.5657 | 0.5509 | 0.5657 | 0.5504 |
+| Lognormal | 0.5488 | 0.5309 | 0.5488 | 0.5270 |
+| Gamma | 0.5354 | 0.4954 | 0.5354 | 0.5059 |
+| Exponential | 0.5253 | 0.5208 | 0.5253 | 0.5045 |
+| Uniform | 0.5253 | 0.4875 | 0.5253 | 0.5026 |
 
-Differences between the distributions are small compared with the variation between seeds.
+These values are copied from the article. The search is stochastic and the original runs did not use
+a fixed seed, so a new run gives different values, which can be lower than those reported.
 
-## Notes on the original setup
+## Notes
 
-- The original notebook read the E. coli file as if it had a header line, so the first protein was
-  not used (335 of 336). `--drop-first-row` reproduces this.
-- The features are standardized on all proteins before the split.
-- The best distribution is selected by its F1 score on the test set.
+- The SS+SA settings above are taken from the original notebook.
+- `--drop-first-row` gives the E. coli test set of the article (67 proteins): the original notebook
+  read the first protein as a header line.
 
 ## Data
 

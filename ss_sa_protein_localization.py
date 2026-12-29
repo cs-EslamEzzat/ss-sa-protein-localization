@@ -608,7 +608,7 @@ def main():
                         help="seeds of the search; the train/test split always uses 42")
     parser.add_argument("--jobs", type=int, default=os.cpu_count(), help="parallel processes")
     parser.add_argument("--drop-first-row", action="store_true",
-                        help="drop the first protein, as in the original notebook run (see README)")
+                        help="drop the first protein, as in the original notebook run")
     parser.add_argument("--quick", action="store_true", help="tiny settings, smoke test only")
     args = parser.parse_args()
 
