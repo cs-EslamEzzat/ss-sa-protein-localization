@@ -4,6 +4,8 @@ Code for the article **"Combining scatter search with simulated annealing for op
 (Eslam E. M. Attia, Osman Ali Sadek Ibrahim, Abdelmgeid A. Ali; *Network Modeling Analysis in Health Informatics and Bioinformatics* 15, 106, 2026).
 https://doi.org/10.1007/s13721-026-00770-y
 
+Archived version: https://doi.org/10.5281/zenodo.25754391
+
 ## Method in brief
 
 - Linear scoring model `L = X W`; the prediction is the class with the highest score.
